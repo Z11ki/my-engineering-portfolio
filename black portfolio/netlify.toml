@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[dev]
+  # Matches server.port in vite.config.js
+  targetPort = 3000
